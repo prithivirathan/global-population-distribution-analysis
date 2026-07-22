@@ -1,0 +1,33 @@
+
+---
+
+# 📝 report.txt
+
+```txt
+Project Title:
+Global Population Distribution Analysis using Data Visualization
+
+Objective:
+The objective of this project is to analyze and visualize global population data using graphical techniques such as bar charts and histograms.
+
+Dataset:
+The dataset used is the World Bank Total Population Dataset (SP.POP.TOTL), which contains population data for countries over multiple years.
+
+Methodology:
+1. The dataset was loaded using Pandas.
+2. Metadata rows were removed to clean the dataset.
+3. Unnecessary columns were dropped.
+4. Aggregate entries such as regions and income groups were removed to retain only countries.
+5. The latest available year (2024) was selected.
+6. Missing values were handled by removing null entries.
+7. A bar chart was created to show the top 10 most populated countries.
+8. A histogram was created to show the distribution of population values.
+
+Results:
+The bar chart highlights countries with the highest population such as India, China, and the United States. The histogram shows that most countries have relatively smaller populations, while a few countries have very large populations.
+
+Conclusion:
+The project successfully demonstrates how data visualization techniques can be applied to real-world datasets to extract meaningful insights. It also shows how population is distributed globally.
+
+Tools Used:
+Python, Pandas, Matplotlib
